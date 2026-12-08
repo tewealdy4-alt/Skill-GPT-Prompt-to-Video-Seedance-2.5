@@ -1,0 +1,1 @@
+# Skill-GPT-Prompt-to-Video-Seedance-2.5
